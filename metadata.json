@@ -1,0 +1,5 @@
+{
+  "name": "Yahtzee Dice Game",
+  "description": "A classic two-player Yahtzee dice game. Roll the dice up to three times, hold the best ones, and score in one of the 13 categories. Compete against a friend to see who can get the highest score and the coveted Yahtzee!",
+  "requestFramePermissions": []
+}
